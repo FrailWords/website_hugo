@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200" font-family="'Lora', Georgia, serif">
+<defs><filter id="sh-what_would_help" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1f2933" flood-opacity="0.12"/></filter></defs>
+<text x="230" y="24" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1f2933">What would help</text>
+<rect x="6" y="40" width="144" height="128" rx="10" fill="#eef2f6" filter="url(#sh-what_would_help)"/><rect x="6" y="40" width="5" height="128" rx="2" fill="#7A95A8"/>
+<path d="M64 52 h20 l8 8 v26 h-28 z" fill="#ffffff" stroke="#7A95A8" stroke-width="1.5"/><line x1="69" y1="66" x2="87" y2="66" stroke="#7A95A8" stroke-width="1.2"/><line x1="69" y1="72" x2="87" y2="72" stroke="#7A95A8" stroke-width="1.2"/><line x1="69" y1="78" x2="87" y2="78" stroke="#7A95A8" stroke-width="1.2"/>
+<circle cx="92" cy="80" r="9" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="86" y1="86" x2="98" y2="74" stroke="#C4907A" stroke-width="2"/>
+<text x="80" y="112" text-anchor="middle" font-size="13" font-weight="600" font-style="normal" fill="#1f2933">A clear page</text>
+<text x="80" y="132" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">that says a website</text>
+<text x="80" y="148" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">is blocked, and why</text>
+<rect x="158" y="40" width="144" height="128" rx="10" fill="#eef3f0" filter="url(#sh-what_would_help)"/><rect x="158" y="40" width="5" height="128" rx="2" fill="#7D9B8A"/>
+<circle cx="216" cy="58" r="2" fill="#7D9B8A"/><line x1="222" y1="58" x2="246" y2="58" stroke="#7D9B8A" stroke-width="2"/>
+<circle cx="216" cy="66" r="2" fill="#7D9B8A"/><line x1="222" y1="66" x2="246" y2="66" stroke="#7D9B8A" stroke-width="2"/>
+<circle cx="216" cy="74" r="2" fill="#7D9B8A"/><line x1="222" y1="74" x2="246" y2="74" stroke="#7D9B8A" stroke-width="2"/>
+<circle cx="216" cy="82" r="2" fill="#7D9B8A"/><line x1="222" y1="82" x2="246" y2="82" stroke="#7D9B8A" stroke-width="2"/>
+<text x="232" y="112" text-anchor="middle" font-size="13" font-weight="600" font-style="normal" fill="#1f2933">A public list</text>
+<text x="232" y="132" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">of block orders, like</text>
+<text x="232" y="148" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">the one for courts</text>
+<rect x="310" y="40" width="144" height="128" rx="10" fill="#f8f1e8" filter="url(#sh-what_would_help)"/><rect x="310" y="40" width="5" height="128" rx="2" fill="#D4A574"/>
+<circle cx="379" cy="66" r="11" fill="none" stroke="#b98a55" stroke-width="2.2"/><line x1="387" y1="74" x2="396" y2="83" stroke="#b98a55" stroke-width="3" stroke-linecap="round"/>
+<text x="384" y="112" text-anchor="middle" font-size="13" font-weight="600" font-style="normal" fill="#1f2933">A way to check</text>
+<text x="384" y="132" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a block, and lift it</text>
+<text x="384" y="148" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">when there's no order</text>
+<text x="230" y="190" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">None of these needs new technology.</text>
+</svg>

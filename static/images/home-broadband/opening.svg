@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 192" font-family="'Lora', Georgia, serif">
+<defs><filter id="sh-opening" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1f2933" flood-opacity="0.12"/></filter><marker id="ar-opening" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker></defs>
+<text x="230" y="24" text-anchor="middle" font-size="13.5" font-weight="600" font-style="normal" fill="#1f2933">Vimeo at home, on Excitel</text>
+<rect x="6" y="40" width="448" height="120" rx="12" fill="#ffffff" stroke="#7A95A8" stroke-width="1.3" filter="url(#sh-opening)"/>
+<path d="M29.0 106.0 q0 -14 11.0 -14 q11.0 0 11.0 14 z" fill="#C4907A" stroke="#1f2933" stroke-width="1.2"/><circle cx="40" cy="86.0" r="7.0" fill="#f1dcc4" stroke="#1f2933" stroke-width="1.2"/><rect x="61" y="94" width="36" height="24" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/><path d="M56 120 h46 l-4 5 h-38 z" fill="#1f2933"/><circle cx="79" cy="106" r="6" fill="none" stroke="#c9ced6" stroke-width="2.2"/><path d="M79 100 a6 6 0 0 1 6 6" fill="none" stroke="#C4907A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="20" y="46" width="130" height="26" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/><path d="M34 71.4 l4 7 l4 -7" fill="#ffffff" stroke="#1f2933" stroke-width="1.2" stroke-linejoin="round"/><line x1="34.8" y1="71.4" x2="41.2" y2="71.4" stroke="#ffffff" stroke-width="2"/><text x="85.0" y="63" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">Why won't it load?</text>
+<rect x="190" y="58" width="246" height="88" rx="8" fill="#ffffff" stroke="#1f2933" stroke-width="1.4"/>
+<rect x="190" y="58" width="246" height="18" rx="8" fill="#eef2f6" stroke="#1f2933" stroke-width="1.4"/>
+<rect x="190" y="68" width="246" height="8" fill="#eef2f6"/>
+<circle cx="200" cy="67" r="2.5" fill="#C4907A"/><circle cx="209" cy="67" r="2.5" fill="#D4A574"/><circle cx="218" cy="67" r="2.5" fill="#7D9B8A"/>
+<rect x="232" y="62" width="150" height="11" rx="5" fill="#ffffff" stroke="#c9ced6"/>
+<text x="307" y="71" text-anchor="middle" font-size="9.5" font-weight="normal" font-style="normal" fill="#6b7280">vimeo.com</text>
+<circle cx="313" cy="111" r="14" fill="none" stroke="#c9ced6" stroke-width="3.5"/>
+<path d="M313 97 a14 14 0 0 1 14 14" fill="none" stroke="#C4907A" stroke-width="3.5" stroke-linecap="round"/>
+<text x="230" y="182" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">No message says the website is blocked. It just never loads.</text>
+</svg>

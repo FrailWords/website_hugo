@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 264" font-family="'Lora', Georgia, serif">
+<defs><filter id="sh-popular_blocks_per_isp" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1f2933" flood-opacity="0.12"/></filter><marker id="ar-popular_blocks_per_isp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker></defs>
+<text x="230" y="24" text-anchor="middle" font-size="13.5" font-weight="600" font-style="normal" fill="#1f2933">Blocked among the 100,000 most popular websites</text>
+<rect x="8" y="48" width="40" height="30" rx="3" fill="#f7ece8" stroke="#1f2933" stroke-width="1.2"/><line x1="28" y1="48" x2="28" y2="40" stroke="#1f2933" stroke-width="1.2"/><circle cx="28" cy="39" r="2" fill="#C4907A"/><rect x="14" y="55" width="8" height="7" fill="#C4907A"/><rect x="34" y="55" width="8" height="7" fill="#C4907A"/><rect x="24" y="66" width="8" height="12" fill="#C4907A"/>
+<text x="60" y="66" text-anchor="start" font-size="12.5" font-weight="600" font-style="normal" fill="#1f2933">Excitel</text>
+<rect x="118" y="50" width="270" height="24" rx="12" fill="#f7ece8" stroke="#C4907A" stroke-width="1.4"/>
+<circle cx="132" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="127.775" y1="66.225" x2="136.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="158" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="153.775" y1="66.225" x2="162.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="184" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="179.775" y1="66.225" x2="188.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="210" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="205.775" y1="66.225" x2="214.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="236" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="231.775" y1="66.225" x2="240.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="262" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="257.775" y1="66.225" x2="266.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="288" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="283.775" y1="66.225" x2="292.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="314" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="309.775" y1="66.225" x2="318.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<circle cx="340" cy="62" r="6.5" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="335.775" y1="66.225" x2="344.225" y2="57.775" stroke="#C4907A" stroke-width="2"/>
+<text x="396" y="67" text-anchor="start" font-size="12.5" font-weight="600" font-style="normal" fill="#1f2933">546</text>
+<rect x="8" y="88" width="40" height="30" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/><line x1="28" y1="88" x2="28" y2="80" stroke="#1f2933" stroke-width="1.2"/><circle cx="28" cy="79" r="2" fill="#7A95A8"/><rect x="14" y="95" width="8" height="7" fill="#7A95A8"/><rect x="34" y="95" width="8" height="7" fill="#7A95A8"/><rect x="24" y="106" width="8" height="12" fill="#7A95A8"/>
+<text x="60" y="106" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">MTNL</text>
+<rect x="118" y="90" width="225" height="24" rx="12" fill="#eef2f6" stroke="#7A95A8" stroke-width="1.4"/>
+<circle cx="132" cy="102" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="127.775" y1="106.225" x2="136.225" y2="97.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="158" cy="102" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="153.775" y1="106.225" x2="162.225" y2="97.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="184" cy="102" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="179.775" y1="106.225" x2="188.225" y2="97.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="210" cy="102" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="205.775" y1="106.225" x2="214.225" y2="97.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="236" cy="102" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="231.775" y1="106.225" x2="240.225" y2="97.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="262" cy="102" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="257.775" y1="106.225" x2="266.225" y2="97.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="288" cy="102" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="283.775" y1="106.225" x2="292.225" y2="97.775" stroke="#7A95A8" stroke-width="2"/>
+<text x="351" y="107" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">457</text>
+<rect x="8" y="128" width="40" height="30" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/><line x1="28" y1="128" x2="28" y2="120" stroke="#1f2933" stroke-width="1.2"/><circle cx="28" cy="119" r="2" fill="#7A95A8"/><rect x="14" y="135" width="8" height="7" fill="#7A95A8"/><rect x="34" y="135" width="8" height="7" fill="#7A95A8"/><rect x="24" y="146" width="8" height="12" fill="#7A95A8"/>
+<text x="60" y="146" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">Airtel</text>
+<rect x="118" y="130" width="152" height="24" rx="12" fill="#eef2f6" stroke="#7A95A8" stroke-width="1.4"/>
+<circle cx="132" cy="142" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="127.775" y1="146.225" x2="136.225" y2="137.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="158" cy="142" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="153.775" y1="146.225" x2="162.225" y2="137.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="184" cy="142" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="179.775" y1="146.225" x2="188.225" y2="137.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="210" cy="142" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="205.775" y1="146.225" x2="214.225" y2="137.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="236" cy="142" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="231.775" y1="146.225" x2="240.225" y2="137.775" stroke="#7A95A8" stroke-width="2"/>
+<text x="278" y="147" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">308</text>
+<rect x="8" y="168" width="40" height="30" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/><line x1="28" y1="168" x2="28" y2="160" stroke="#1f2933" stroke-width="1.2"/><circle cx="28" cy="159" r="2" fill="#7A95A8"/><rect x="14" y="175" width="8" height="7" fill="#7A95A8"/><rect x="34" y="175" width="8" height="7" fill="#7A95A8"/><rect x="24" y="186" width="8" height="12" fill="#7A95A8"/>
+<text x="60" y="186" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">ACT</text>
+<rect x="118" y="170" width="145" height="24" rx="12" fill="#eef2f6" stroke="#7A95A8" stroke-width="1.4"/>
+<circle cx="132" cy="182" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="127.775" y1="186.225" x2="136.225" y2="177.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="158" cy="182" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="153.775" y1="186.225" x2="162.225" y2="177.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="184" cy="182" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="179.775" y1="186.225" x2="188.225" y2="177.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="210" cy="182" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="205.775" y1="186.225" x2="214.225" y2="177.775" stroke="#7A95A8" stroke-width="2"/>
+<text x="271" y="187" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">294</text>
+<rect x="8" y="208" width="40" height="30" rx="3" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/><line x1="28" y1="208" x2="28" y2="200" stroke="#1f2933" stroke-width="1.2"/><circle cx="28" cy="199" r="2" fill="#7A95A8"/><rect x="14" y="215" width="8" height="7" fill="#7A95A8"/><rect x="34" y="215" width="8" height="7" fill="#7A95A8"/><rect x="24" y="226" width="8" height="12" fill="#7A95A8"/>
+<text x="60" y="226" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">Jio</text>
+<rect x="118" y="210" width="142" height="24" rx="12" fill="#eef2f6" stroke="#7A95A8" stroke-width="1.4"/>
+<circle cx="132" cy="222" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="127.775" y1="226.225" x2="136.225" y2="217.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="158" cy="222" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="153.775" y1="226.225" x2="162.225" y2="217.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="184" cy="222" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="179.775" y1="226.225" x2="188.225" y2="217.775" stroke="#7A95A8" stroke-width="2"/>
+<circle cx="210" cy="222" r="6.5" fill="#ffffff" stroke="#7A95A8" stroke-width="2"/><line x1="205.775" y1="226.225" x2="214.225" y2="217.775" stroke="#7A95A8" stroke-width="2"/>
+<text x="268" y="227" text-anchor="start" font-size="12.5" font-weight="normal" font-style="normal" fill="#1f2933">288</text>
+<text x="230" y="254" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">Excitel measured in December 2026, the others in March 2026.</text>
+</svg>
