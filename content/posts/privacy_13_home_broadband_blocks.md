@@ -175,7 +175,7 @@ The government [ordered Vimeo blocked][8] in December 2014, and [said it would u
 
 Most of the other 31 websites from the 2014 order open on Excitel. When I checked, [Vimeo's own help page][10] listed only China and Indonesia as countries that block Vimeo.
 
-{{< figure size="narrow" src="/images/home-broadband/block_outlives.svg" alt="Vimeo's unblock was announced in 2015, a court said to allow access to Vikatan in 2025, the IT Ministry said it never ordered Linktree blocked, and no order was found for Medium. Excitel blocks all four today" >}}
+{{< figure size="narrow" src="/images/home-broadband/block_outlives.svg" alt="Vimeo's unblock was announced in 2015, a court said to allow access to Vikatan in 2025, the IT Ministry had no record of an order for Linktree, and no order was found for Medium. Excitel blocks all four today" >}}
 
 The public record doesn't explain three more of Excitel's blocks:
 
@@ -187,6 +187,8 @@ Excitel still blocks all four names today.
 
 ## How to Get Past the Blocks
 
+*Some blocks may come from a court or government order. I don't know what the law says about getting past those, so please check before you do.*
+
 The blocks I found are all in the answers from Excitel's DNS server. So if your laptop asks a different DNS server, these blocks go away.
 
 {{< figure size="narrow" src="/images/home-broadband/getting_past.svg" alt="Before: with Excitel's DNS server, Vimeo never loads. After: with the DNS setting changed to 1.1.1.1, Vimeo opens" >}}
@@ -197,7 +199,7 @@ Two public DNS servers are easy to remember: 8.8.8.8 from Google and 1.1.1.1 fro
 
 You can change the DNS server in any one of these places:
 
-- **On your home router.** Set the DNS server to 8.8.8.8, 1.1.1.1 or both. Every device at home then asks that server instead of Excitel's.
+- **On your home router.** Set the DNS server to 8.8.8.8, 1.1.1.1 or both. Most devices at home then ask that server instead of Excitel's.
 - **On an Android phone.** Go to Settings, then Network & internet, then Private DNS. Choose "Private DNS provider hostname" and enter `dns.google` or `one.one.one.one`. Some phone makers put this menu in a slightly different place.
 - **On an iPhone.** Go to Settings, then Wi-Fi, and tap the "i" next to your home Wi-Fi. Tap Configure DNS and change Automatic to Manual. Remove the servers already listed, add `8.8.8.8`, `1.1.1.1` or both, and tap Save.
 - **On a Mac.** Go to System Settings, then Network. Choose Wi-Fi, click Details, then DNS. Click the add button under DNS Servers, enter `8.8.8.8`, `1.1.1.1` or both, and click OK.
@@ -249,6 +251,7 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 - *It said every block order is secret, and left out one of the legal reasons for a block.*
 - *It said a provider may block only when a court or the government orders it. The licence lists other exceptions too.*
 - *It showed court orders going through the committee. Rule 10 sends them to the IT Secretary.*
+- *It said the blocks on Linktree and Medium go against the public record. The record is unclear.*
 
 ---
 
