@@ -141,7 +141,7 @@ So typing studocu.com can fail, while a shared link to www.studocu.com opens.
 
 The central government can order a website blocked under [Section 69A of the IT Act][2]. Courts can order blocks too, and [Rule 10 of the Blocking Rules][3] covers how those orders are carried out.
 
-{{< figure size="narrow" src="/images/home-broadband/block_order_path.svg" alt="A cartoon in four panels: a ministry asks for a block, a committee looks at the request, the IT Secretary approves it, and the order goes to providers. At the end, you sit at your laptop and usually don't see the order, because Rule 16 asks for strict confidentiality. Court orders skip the committee, and emergency blocks can start before the committee looks at them" >}}
+{{< figure size="narrow" src="/images/home-broadband/block_order_path.svg" alt="A cartoon in four panels: a ministry asks for a block, a committee looks at the request, the IT Secretary approves it, and the order goes to providers. At the end, you sit at your laptop and usually don't see the order, because Rule 16 asks for strict confidentiality. A court can also order a block, and that order goes to the IT Secretary without going through the committee. Emergency blocks can start before the committee looks at them" >}}
 
 Section 69A allows a block only for a few reasons:
 
