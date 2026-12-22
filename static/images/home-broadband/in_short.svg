@@ -14,8 +14,8 @@
 <rect x="6" y="148" width="218" height="96" rx="10" fill="#f8f1e8" filter="url(#sh-in_short)"/><rect x="6" y="148" width="5" height="96" rx="2" fill="#D4A574"/>
 <path d="M24 178 h20 l8 8 v26 h-28 z" fill="#ffffff" stroke="#D4A574" stroke-width="1.5"/><line x1="29" y1="192" x2="47" y2="192" stroke="#D4A574" stroke-width="1.2"/><line x1="29" y1="198" x2="47" y2="198" stroke="#D4A574" stroke-width="1.2"/><circle cx="46" cy="208" r="6" fill="#D4A574"/>
 <text x="138" y="186" text-anchor="middle" font-size="22" font-weight="600" font-style="normal" fill="#b98a55">4</text>
-<text x="138" y="210" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">blocks go against</text>
-<text x="138" y="227" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">the public record</text>
+<text x="138" y="210" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">blocks the public record</text>
+<text x="138" y="227" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">doesn't explain</text>
 <rect x="236" y="148" width="218" height="96" rx="10" fill="#eef3f0" filter="url(#sh-in_short)"/><rect x="236" y="148" width="5" height="96" rx="2" fill="#7D9B8A"/>
 <rect x="254" y="182" width="36" height="24" rx="3" fill="#ffffff" stroke="#7D9B8A" stroke-width="1.6"/><path d="M248 210 h48 l-4 5 h-40 z" fill="#7D9B8A"/>
 <text x="368" y="186" text-anchor="middle" font-size="22" font-weight="600" font-style="normal" fill="#7D9B8A">1 setting</text>
