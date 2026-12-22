@@ -151,7 +151,9 @@ Excitel blocks every name I tried that ends in pantheonsite.io, even one I made 
 - www.parkinson.org, a charity for people with Parkinson's disease
 - www.ithaca.edu and www.unlv.edu, two American universities
 
-I found 20 websites like this among the 100,000 most popular. I don't know why Excitel blocks pantheonsite.io.
+I found 20 websites like this among the 100,000 most popular. The other 14 are www.atlanticcouncil.org, www.baa.org, www.davidson.edu, www.discoveryeducation.com, www.georgiaaquarium.org, www.kettering.edu, www.mallofamerica.com, www.maryville.edu, www.penguinrandomhouse.ca, www.principal.cl, www.saic.edu, www.uccs.edu, www.ufcespanol.com and www.verint.com.
+
+I don't know why Excitel blocks pantheonsite.io.
 
 ## Who Decides What Gets Blocked
 
