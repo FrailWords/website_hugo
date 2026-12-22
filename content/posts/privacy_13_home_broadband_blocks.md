@@ -109,7 +109,7 @@ domain.block.excitel.in.  3  IN  A      162.159.128.61
 ### What the Blocking Server Does
 
 - Over http, the server answers "301 Moved Permanently". It sends the browser back to http://vimeo.com/. So the browser goes round in a loop.
-- Over https, the browser waits for a reply that never comes.
+- Over https, the page never arrives. In my tests, the server usually closed the connection at once, and sometimes didn't reply at all.
 
 ## What Excitel Blocks
 
