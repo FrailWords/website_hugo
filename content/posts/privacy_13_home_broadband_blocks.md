@@ -242,17 +242,6 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 
 *This post is part of my ongoing Privacy series. Previously: [Theatre of Authentication][14] looked at what an OTP actually approves.*
 
-*Corrected on 22 December 2026. An earlier version of this post had these mistakes:*
-
-- *It said Excitel blocks more of the popular websites than the other providers. Four of the six blocked more. I had compared a 2025 block list with the popular websites of December 2026.*
-- *It said the other providers were measured in March 2026. They were measured between March and September 2025.*
-- *It said some websites were blocked only on Excitel. The 2025 data can't show what other providers block today.*
-- *It didn't say that some of the blocked websites still open at their longer address.*
-- *It said every block order is secret, and left out one of the legal reasons for a block.*
-- *It said a provider may block only when a court or the government orders it. The licence lists other exceptions too.*
-- *It showed court orders going through the committee. Rule 10 sends them to the IT Secretary.*
-- *It said the blocks on Linktree and Medium go against the public record. The record is unclear.*
-
 ---
 
 **References**
