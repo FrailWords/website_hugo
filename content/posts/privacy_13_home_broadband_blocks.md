@@ -28,7 +28,7 @@ I then compared my results with [*Poisoned Wells*][1]. *Poisoned Wells* is a stu
 
 ## In Short
 
-{{< figure size="narrow" src="/images/home-broadband/in_short.svg" alt="About 2,000 of the top million websites are blocked on Excitel. 15 of 19 everyday websites in this post aren't on the 2025 study's list. 4 blocks the public record doesn't explain. One setting, a different DNS server, got past every block I tried" >}}
+{{< figure size="narrow" src="/images/home-broadband/in_short.svg" alt="About 2,000 of the top million websites are blocked on Excitel. 9 of 11 everyday websites in this post aren't on the 2025 study's list. 4 blocks the public record doesn't explain. One setting, a different DNS server, got past every block I tried" >}}
 
 The numbers come from my scan and the [*Poisoned Wells* list][15]. Requests to block a website are confidential under [Rule 16][3].
 
@@ -123,17 +123,35 @@ Some are blocks you'd expect, like piracy, porn and betting sites. But some are 
 
 Four of the six providers in [*Poisoned Wells*][1] blocked more of the popular websites in 2025 than Excitel does now. The most popular websites change over time. The other providers' counts use the study's own popularity ranks. Excitel's count uses the ranks from December 2026.
 
-{{< figure size="narrow" src="/images/home-broadband/everyday_blocks.svg" alt="Everyday websites blocked on Excitel, by kind: links (t.me, goo.gl, wa.link, linktr.ee), videos (vimeo.com, dailymotion.com), reading (medium.com, issuu.com, deviantart.com, studocu.com), news (dawn.com, vikatan.com, ledauphine.com), homes and shops (housing.com, quikr.com, aliexpress.com) and travel (sbb.ch, holafly.com, saily.com). All but t.me, dailymotion.com, dawn.com and aliexpress.com are missing from the 2025 study's list" >}}
+{{< figure size="narrow" src="/images/home-broadband/everyday_blocks.svg" alt="Everyday websites blocked on Excitel, by kind: links (t.me, goo.gl, wa.link, linktr.ee), videos (vimeo.com), reading (medium.com, issuu.com), news (dawn.com), homes (housing.com) and travel (sbb.ch, saily.com). All but t.me and dawn.com are missing from the 2025 study's list" >}}
 
-15 of these 19 websites aren't in the [*Poisoned Wells* list][15] of websites blocked by the other six providers in 2025. The other four were each blocked by at least one of the six.
+9 of these 11 websites aren't in the [*Poisoned Wells* list][15] of websites blocked by the other six providers in 2025. The other two were each blocked by at least one of the six.
 
-Some of these blocks cover only the short name. Seven of the 19 normally send visitors on to a longer address, like www.studocu.com, and Excitel doesn't block the longer address:
+### Addresses With and Without www
 
-- dailymotion.com, deviantart.com and studocu.com
-- vikatan.com and ledauphine.com
-- quikr.com and holafly.com
+Many websites have two addresses, one with www and one without. Ideally, both should open. On Excitel, sometimes only one of the two is blocked:
 
-So typing studocu.com can fail, while a shared link to www.studocu.com opens.
+| Website | Without www | With www |
+|---|---|---|
+| Vimeo | blocked | blocked |
+| Vikatan | blocked | opens |
+| Docker | sends you to the www address | blocked |
+
+So typing vikatan.com fails, but www.vikatan.com opens. For Docker, neither address gets you to the website.
+
+### When One Block Reaches Other Websites
+
+Some websites are blocked because of where they're hosted. *Pantheon* is a company that hosts websites for other organisations. Many of those websites have a second name behind the scenes that ends in pantheonsite.io.
+
+Excitel blocks every name I tried that ends in pantheonsite.io, even one I made up. So websites that depend on those names are blocked too:
+
+- www.docker.com, a tool for software developers
+- www.unwomen.org, the UN's organisation for women
+- www.guggenheim.org, the museum in New York
+- www.parkinson.org, a charity for people with Parkinson's disease
+- www.ithaca.edu and www.unlv.edu, two American universities
+
+I found 20 websites like this among the 100,000 most popular. I don't know why Excitel blocks pantheonsite.io.
 
 ## Who Decides What Gets Blocked
 
@@ -175,7 +193,7 @@ The government [ordered Vimeo blocked][8] in December 2014, and [said it would u
 
 Most of the other 31 websites from the 2014 order open on Excitel. When I checked, [Vimeo's own help page][10] listed only China and Indonesia as countries that block Vimeo.
 
-{{< figure size="narrow" src="/images/home-broadband/block_outlives.svg" alt="Vimeo's unblock was announced in 2015, a court said to allow access to Vikatan in 2025, the IT Ministry had no record of an order for Linktree, and no order was found for Medium. Excitel blocks all four today" >}}
+{{< figure size="narrow" src="/images/home-broadband/block_outlives.svg" alt="Vimeo's unblock was announced in 2015, a court said to allow access to Vikatan in 2025, the IT Ministry had no record of an order for Linktree, and no order was found for Medium. Excitel blocks all four names today, and for Vikatan only the short name" >}}
 
 The public record doesn't explain three more of Excitel's blocks:
 
