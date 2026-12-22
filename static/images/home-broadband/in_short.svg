@@ -21,5 +21,5 @@
 <text x="368" y="186" text-anchor="middle" font-size="22" font-weight="600" font-style="normal" fill="#7D9B8A">1 setting</text>
 <text x="368" y="210" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a different DNS server got</text>
 <text x="368" y="227" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">past every block I tried</text>
-<text x="230" y="270" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">Government block orders are secret, so outsiders can't check most of these blocks.</text>
+<text x="230" y="270" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">Block requests are confidential, so outsiders can't check most of these blocks.</text>
 </svg>

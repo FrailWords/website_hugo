@@ -30,7 +30,7 @@ I then compared my results with [*Poisoned Wells*][1]. *Poisoned Wells* is a stu
 
 {{< figure size="narrow" src="/images/home-broadband/in_short.svg" alt="About 2,000 of the top million websites are blocked on Excitel. 15 of 19 everyday websites in this post aren't on the 2025 study's list. 4 blocks go against the public record. One setting, a different DNS server, got past every block I tried" >}}
 
-The numbers come from my scan and the [*Poisoned Wells* list][15]. The government's block orders are secret under [Rule 16][3].
+The numbers come from my scan and the [*Poisoned Wells* list][15]. Requests to block a website are confidential under [Rule 16][3].
 
 {{< figure size="narrow" src="/images/home-broadband/what_would_help.svg" alt="What would help: a clear page that says a website is blocked and why, a public list of block orders, and a way to check a block and lift it when there's no order" >}}
 
@@ -86,7 +86,7 @@ This kind of block is called *DNS blocking*. It's one of four ways to block a we
 
 The *SNI* is the website's name, sent in plain text at the start of a secure https connection. Older http websites send the whole page request in plain text, so the provider can swap in its own page.
 
-Indian law doesn't say which way a provider must use. [*Poisoned Wells*][1] says "ISPs are free to choose and implement traffic filtering mechanisms according to their own technical abilities and operational needs".
+Providers don't all block in the same way. [*Poisoned Wells*][1] says "ISPs are free to choose and implement traffic filtering mechanisms according to their own technical abilities and operational needs".
 
 I only measured DNS blocking on Excitel. So the rest of this post is about DNS blocking.
 
@@ -137,9 +137,11 @@ So typing studocu.com can fail, while a shared link to www.studocu.com opens.
 
 ## Who Decides What Gets Blocked
 
+*I'm not a lawyer. This section is my reading of the public documents linked here, and it isn't legal advice.*
+
 The central government can order a website blocked under [Section 69A of the IT Act][2]. Courts can order blocks too, and [Rule 10 of the Blocking Rules][3] covers how those orders are carried out.
 
-{{< figure size="narrow" src="/images/home-broadband/block_order_path.svg" alt="A cartoon in four panels: a ministry or a court asks for a block, a committee looks at the request, the IT Secretary signs off, and the order goes to every provider, including Airtel, Jio and Excitel. At the end, you sit at your laptop and never see the order, because Rule 16 keeps every step confidential" >}}
+{{< figure size="narrow" src="/images/home-broadband/block_order_path.svg" alt="A cartoon in four panels: a ministry asks for a block, a committee looks at the request, the IT Secretary approves it, and the order goes to providers. At the end, you sit at your laptop and usually don't see the order, because Rule 16 asks for strict confidentiality. Court orders skip the committee, and emergency blocks can start before the committee looks at them" >}}
 
 Section 69A allows a block only for a few reasons:
 
@@ -147,19 +149,21 @@ Section 69A allows a block only for a few reasons:
 - defence and the security of the State
 - friendly relations with other countries
 - public order
-- stopping people from being incited to commit a serious crime related to any of these
+- preventing "incitement to the commission of any cognizable offence relating to above"
 
-These orders are secret. [Rule 16][3] of the blocking rules says every request to block a website, and every action taken on it, has to be kept confidential. Some blocks ordered by courts are public.
+[Rule 16][3] of the blocking rules says "strict confidentiality shall be maintained regarding all the requests and complaints received and actions taken thereof".
 
-In 2015, the [Supreme Court kept the blocking law][4] in place. One reason it gave is that every order has to write down why a website is blocked, so anyone affected can challenge the block in court. A secret order can't be read, so challenging it is much harder.
+In 2015, the [Supreme Court kept the blocking law][4] in place. One reason it gave is that every order has to write down why a website is blocked, so anyone affected can challenge the block in court. My understanding is that an order nobody can read is much harder to challenge.
 
-In 2025, the digital rights group [SFLC.in went to the Supreme Court][5] to end this secrecy. The court has asked the government to answer.
+In 2025, the digital rights group [SFLC.in went to the Supreme Court][5] to challenge Rule 16. The court has issued a notice to the government.
 
-Providers have a rule of their own too. [Since 2019][7], a provider's licence says it has to treat every website the same, and can't block one on its own. This is called [net neutrality][6]. A provider may block a website only when a court or the government orders it, and even then the licence says the provider has to be open about the block.
+Providers have a rule of their own too, called *net neutrality*. The internet provider licence was [amended to include it in May 2019][7]. The [standard licence][6] says a provider "shall not engage in any discriminatory treatment of content", and it names blocking as one example.
 
-{{< figure size="narrow" src="/images/home-broadband/provider_risk.svg" alt="Under Section 69A, a provider that ignores a block order faces up to seven years in prison. A provider that blocks with no order faces no penalty under Section 69A" >}}
+The licence lists a few exceptions, such as court orders, government directions, grave public emergencies and network security. An exception has to be "proportionate, transient and transparent". I couldn't confirm which licence Excitel holds.
 
-If a provider ignores a block order, the [blocking law][2] allows up to seven years in prison. The blocking law says nothing about a provider that blocks too much.
+{{< figure size="narrow" src="/images/home-broadband/provider_risk.svg" alt="Under Section 69A, a provider that ignores a block order faces up to seven years in prison. Section 69A doesn't mention a provider that blocks with no order" >}}
+
+If a provider ignores a block order, the [blocking law][2] allows up to seven years in prison. Section 69A doesn't mention a provider that blocks too much. Other laws or rules might.
 
 ## Blocks That Go Against the Public Record
 
@@ -217,9 +221,9 @@ From here on, this is my opinion, based on the sources above.
 
 When one of these links fails, I think most people assume the website is down or their Wi-Fi is acting up. They try again later and then give up.
 
-{{< figure size="narrow" src="/images/home-broadband/two_possibilities.svg" alt="Why does Excitel block these? Either a secret order exists and Excitel follows it, so the secrecy hides it, or there's no order at all and Excitel blocks anyway, against the licence rules. Either way, nobody outside can tell" >}}
+{{< figure size="narrow" src="/images/home-broadband/two_possibilities.svg" alt="Why does Excitel block these? Either a secret order exists and Excitel follows it, so the secrecy hides it, or there's no order at all and Excitel blocks anyway, which the licence may not allow. Either way, nobody outside can tell" >}}
 
-The blocking law punishes a provider for blocking too little and says nothing about blocking too much. So once a block is in place, a provider has little reason to remove it.
+Section 69A has a penalty for ignoring a block order, and doesn't mention blocking too much. So once a block is in place, I think a provider has little reason to remove it.
 
 Changing the DNS server takes a minute, if you know what DNS is. So these blocks mostly stop the people who know the least about how the internet works.
 
@@ -234,6 +238,8 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 - *It said some websites were blocked only on Excitel. The 2025 data can't show what other providers block today.*
 - *It didn't say that some of the blocked websites still open at their longer address.*
 - *It said every block order is secret, and left out one of the legal reasons for a block.*
+- *It said a provider may block only when a court or the government orders it. The licence lists other exceptions too.*
+- *It showed court orders going through the committee. Rule 10 sends them to the IT Secretary.*
 
 ---
 
