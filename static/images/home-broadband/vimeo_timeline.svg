@@ -12,11 +12,11 @@
 <circle cx="173" cy="106" r="7" fill="#7D9B8A" stroke="#ffffff" stroke-width="2"/>
 <text x="173" y="132" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">unblock</text>
 <text x="173" y="148" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">announced</text>
-<text x="288" y="52" text-anchor="middle" font-size="11.5" font-weight="600" font-style="normal" fill="#6b7280">Mar 2026</text>
+<text x="288" y="52" text-anchor="middle" font-size="11.5" font-weight="600" font-style="normal" fill="#6b7280">2025</text>
 <circle cx="288" cy="75" r="9" fill="#b98a55"/><path d="M284 75 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
 <circle cx="288" cy="106" r="7" fill="#D4A574" stroke="#ffffff" stroke-width="2"/>
-<text x="288" y="132" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">not blocked by</text>
-<text x="288" y="148" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">six others</text>
+<text x="288" y="132" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">not found blocked</text>
+<text x="288" y="148" text-anchor="middle" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">on six others</text>
 <text x="403" y="52" text-anchor="middle" font-size="11.5" font-weight="600" font-style="normal" fill="#6b7280">Dec 2026</text>
 <circle cx="403" cy="75" r="11" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="395.85" y1="82.15" x2="410.15" y2="67.85" stroke="#C4907A" stroke-width="2"/>
 <circle cx="403" cy="106" r="7" fill="#C4907A" stroke="#ffffff" stroke-width="2"/>

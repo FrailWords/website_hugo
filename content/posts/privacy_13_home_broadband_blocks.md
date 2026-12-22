@@ -24,11 +24,11 @@ So I wanted to find out:
 
 Together with Claude, I wrote a small script. The script checks the million most popular websites on my Excitel connection.
 
-I then compared my results with [*Poisoned Wells*][1]. *Poisoned Wells* is a study by Karan Saini at Georgia Tech. The study checked six Indian broadband providers in March 2026.
+I then compared my results with [*Poisoned Wells*][1]. *Poisoned Wells* is a study by Karan Saini at Georgia Tech. The study checked six Indian broadband providers between March and September 2025, and came out in March 2026.
 
 ## In Short
 
-{{< figure size="narrow" src="/images/home-broadband/in_short.svg" alt="About 2,000 of the top million websites are blocked on Excitel. 15 of 19 everyday websites in this post are blocked only on Excitel. 4 blocks go against the public record. One setting, a different DNS server, got past every block I tried" >}}
+{{< figure size="narrow" src="/images/home-broadband/in_short.svg" alt="About 2,000 of the top million websites are blocked on Excitel. 15 of 19 everyday websites in this post aren't on the 2025 study's list. 4 blocks go against the public record. One setting, a different DNS server, got past every block I tried" >}}
 
 The numbers come from my scan and the [*Poisoned Wells* list][15]. Block orders are secret under [Rule 16][3].
 
@@ -119,11 +119,11 @@ Some are blocks you'd expect, like piracy, porn and betting sites. But many are 
 
 {{< figure size="narrow" src="/images/home-broadband/popular_blocks_per_isp.svg" alt="Blocked among the 100,000 most popular websites: Excitel 546, MTNL 457, Airtel 308, ACT 294, Jio 288" >}}
 
-Excitel blocks more of the popular websites than any of the other providers in [*Poisoned Wells*][1]. Airtel and Jio block about half as many.
+Excitel blocks more of the popular websites today than any of the six providers in [*Poisoned Wells*][1] did in 2025. Airtel and Jio blocked about half as many. The other providers may block more now, because my scan came more than a year later.
 
-{{< figure size="narrow" src="/images/home-broadband/everyday_blocks.svg" alt="Everyday websites blocked on Excitel, by kind: links (t.me, goo.gl, wa.link, linktr.ee), videos (vimeo.com, dailymotion.com), reading (medium.com, issuu.com, deviantart.com, studocu.com), news (dawn.com, vikatan.com, ledauphine.com), homes and shops (housing.com, quikr.com, aliexpress.com) and travel (sbb.ch, holafly.com, saily.com). All but t.me, dailymotion.com, dawn.com and aliexpress.com are blocked only on Excitel" >}}
+{{< figure size="narrow" src="/images/home-broadband/everyday_blocks.svg" alt="Everyday websites blocked on Excitel, by kind: links (t.me, goo.gl, wa.link, linktr.ee), videos (vimeo.com, dailymotion.com), reading (medium.com, issuu.com, deviantart.com, studocu.com), news (dawn.com, vikatan.com, ledauphine.com), homes and shops (housing.com, quikr.com, aliexpress.com) and travel (sbb.ch, holafly.com, saily.com). All but t.me, dailymotion.com, dawn.com and aliexpress.com are missing from the 2025 study's list" >}}
 
-15 of these 19 websites aren't in the [*Poisoned Wells* list][15] of websites blocked by the other six providers in March 2026.
+15 of these 19 websites aren't in the [*Poisoned Wells* list][15] of websites blocked by the other six providers in 2025. The other four were each blocked by one of the six.
 
 ## Who Decides What Gets Blocked
 
@@ -150,17 +150,23 @@ Providers have a rule of their own too. [Since 2019][7], a provider's licence sa
 
 If a provider ignores a block order, the [blocking law][2] allows up to seven years in prison. The blocking law says nothing about a provider that blocks too much.
 
-## Blocks With No Order Behind Them
+## Blocks That Go Against the Public Record
 
 The government [ordered Vimeo blocked][8] in December 2014, and [said it would unblock][9] Vimeo in early January 2015.
 
-{{< figure size="narrow" src="/images/home-broadband/vimeo_timeline.svg" alt="Vimeo was ordered blocked in December 2014 and the unblock was announced in January 2015. In March 2026 none of six other providers blocked it, and in December 2026 Excitel still blocks it" >}}
+{{< figure size="narrow" src="/images/home-broadband/vimeo_timeline.svg" alt="Vimeo was ordered blocked in December 2014 and the unblock was announced in January 2015. In 2025 it was not found blocked on six other providers, and in December 2026 Excitel still blocks it" >}}
 
 Most of the other 31 websites from the 2014 order open on Excitel. [Vimeo's own help page][10] lists only China and Indonesia as countries that block Vimeo.
 
 {{< figure size="narrow" src="/images/home-broadband/block_outlives.svg" alt="Vimeo's unblock was announced in 2015, a court said to allow access to Vikatan in 2025, the IT Ministry said it never ordered Linktree blocked, and no order was found for Medium. Excitel blocks all four today" >}}
 
-The same goes for three more websites. In 2025, a [court told the government to allow access][12] to Vikatan once a cartoon was taken down. The IT Ministry [said it never ordered Linktree blocked][11], and [MediaNama][11] found no order for Medium. Excitel still blocks all four, and none of them is in the [*Poisoned Wells*][15] list for the other providers.
+Three more websites are blocked on Excitel even though the public record points the other way:
+
+- **Vikatan.** In 2025, a [court told the government to allow access][12] once a cartoon was taken down.
+- **Linktree.** In August 2025, Linktree was [briefly blocked on Jio, ACT and other providers][16]. The IT Ministry said it had no record of an order. An unnamed telecom official [said a security agency had ordered the block][11]. Linktree came back for most users that month.
+- **Medium.** In October 2025, Medium was [blocked for some Airtel and Jio users][11], while other Airtel users could still open it. MediaNama found no public order.
+
+Excitel still blocks all four websites today.
 
 ## How to Get Past the Blocks
 
@@ -192,15 +198,15 @@ Changing the DNS server only gets past DNS blocking. A provider that blocks by t
 
 ## What This Means for All of Us
 
-{{< figure size="narrow" src="/images/home-broadband/same_street.svg" alt="Two homes on the same street. On Excitel, a friend's Maps location, a Telegram group link, a shop's WhatsApp chat, a flat on housing.com, notes on studocu.com and an article on Medium are all blocked. On Airtel or Jio, all six open" >}}
+{{< figure size="narrow" src="/images/home-broadband/same_street.svg" alt="Two homes on the same street. On Excitel in 2026, a goo.gl short link, a Telegram group link, a shop's WhatsApp chat, a flat on housing.com, notes on studocu.com and a film on Vimeo are all blocked. None of the six was found blocked on Airtel or Jio in 2025" >}}
 
-Two people on the same street see a different internet, just because they pay different providers. In [*Poisoned Wells*][15], none of these six was blocked on Airtel or Jio.
+Two people on the same street can see a different internet, just because they pay different providers. In the [*Poisoned Wells* data][15] from 2025, none of these six was found blocked on Airtel or Jio.
 
 When one of these links fails, most people think the website is down or their Wi-Fi is acting up. They try again later and then give up.
 
 From here on, this is my opinion, based on the sources above.
 
-{{< figure size="narrow" src="/images/home-broadband/two_possibilities.svg" alt="Why does Excitel block these? Either a secret order exists and only Excitel follows it, so the secrecy hides it, or there's no order at all and Excitel blocks anyway, against its own licence. Either way, nobody outside can tell" >}}
+{{< figure size="narrow" src="/images/home-broadband/two_possibilities.svg" alt="Why does Excitel block these? Either a secret order exists and Excitel follows it, so the secrecy hides it, or there's no order at all and Excitel blocks anyway, against its own licence. Either way, nobody outside can tell" >}}
 
 The blocking law punishes a provider for blocking too little and says nothing about blocking too much. So once a block is in place, nothing pushes a provider to remove it.
 
@@ -209,6 +215,8 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 ---
 
 *This post is part of my ongoing Privacy series. Previously: [Theatre of Authentication][14] looked at what an OTP actually approves.*
+
+*Corrected on 22 December 2026: an earlier version said the other six providers were measured in March 2026. They were measured between March and September 2025. The earlier version also said some websites were blocked only on Excitel, which the 2025 data can't show for today.*
 
 ---
 
@@ -229,6 +237,7 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 13. [DoT: blocking instructions to ISPs under court orders][13]
 14. [Theatre of Authentication][14]
 15. [Poisoned Wells data: DNS measurements by ISP][15]
+16. [MediaNama: Linktree blocked in India][16]
 
 [1]: <https://dnsblocks.in> "Poisoned Wells"
 [2]: <https://www.meity.gov.in/static/uploads/2024/10/1d131885a32a55ddd3a91c5e93d373af.pdf> "Information Technology Act 2000"
@@ -245,3 +254,4 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 [13]: <https://dot.gov.in/blocking-notificationsinstructions-internet-service-licensees-under-court-orders> "DoT blocking instructions"
 [14]: </posts/privacy_12_theatre_of_authentication/> "Theatre of Authentication"
 [15]: <https://github.com/qurbat/dnsblocks.in/tree/main/data#raw-dns-measurements-by-isp> "Poisoned Wells data"
+[16]: <https://www.medianama.com/2025/08/223-linktree-blocked-india-meity-takedown-order/> "MediaNama, August 2025"

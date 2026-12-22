@@ -44,5 +44,5 @@
 <rect x="374" y="242" width="80" height="30" rx="15" fill="#f7ece8" stroke="#C4907A" stroke-width="1.4"/>
 <circle cx="390" cy="257" r="7" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="385.45" y1="261.55" x2="394.55" y2="252.45" stroke="#C4907A" stroke-width="2"/>
 <text x="401" y="262" text-anchor="start" font-size="11.5" font-weight="600" font-style="normal" fill="#1f2933">blocked</text>
-<text x="230" y="304" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">None of the four is in the Poisoned Wells list for the other six providers.</text>
+<text x="230" y="304" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">Other providers blocked Linktree and Medium for some users in 2025.</text>
 </svg>

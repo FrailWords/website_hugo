@@ -3,9 +3,9 @@
 <text x="230" y="24" text-anchor="middle" font-size="13.5" font-weight="600" font-style="normal" fill="#1f2933">Two homes on the same street</text>
 <rect x="6" y="40" width="218" height="262" rx="12" fill="#f7ece8" stroke="#C4907A" stroke-width="1.3" filter="url(#sh-same_street)"/>
 <path d="M26 74 l26 -20 l26 20 v28 h-52 z" fill="#f7ece8" stroke="#1f2933" stroke-width="1.4" stroke-linejoin="round"/><rect x="46" y="84" width="12" height="18" fill="#C4907A"/><rect x="32" y="78" width="9" height="8" fill="#C4907A"/><rect x="63" y="78" width="9" height="8" fill="#C4907A"/>
-<text x="138" y="84" text-anchor="middle" font-size="13" font-weight="600" font-style="normal" fill="#1f2933">on Excitel</text>
-<path d="M28 135 q-6 -7 -6 -10 a6 6 0 0 1 12 0 q0 3 -6 10 z" fill="#7A95A8"/><circle cx="28" cy="125" r="2" fill="#ffffff"/>
-<text x="46" y="132" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a friend's Maps location</text>
+<text x="148" y="84" text-anchor="middle" font-size="13" font-weight="600" font-style="normal" fill="#1f2933">Excitel, 2026</text>
+<rect x="22" y="120" width="14" height="14" rx="2" fill="none" stroke="#7A95A8" stroke-width="1.6"/><line x1="25" y1="125" x2="33" y2="125" stroke="#7A95A8" stroke-width="1.3"/><line x1="25" y1="129" x2="33" y2="129" stroke="#7A95A8" stroke-width="1.3"/>
+<text x="46" y="132" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a goo.gl short link</text>
 <circle cx="204" cy="127" r="7" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="199.45" y1="131.55" x2="208.55" y2="122.45" stroke="#C4907A" stroke-width="2"/>
 <path d="M22 155 l14 -6 l-4 13 l-3 -5 z" fill="#7A95A8"/>
 <text x="46" y="160" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a Telegram group link</text>
@@ -19,14 +19,14 @@
 <rect x="23" y="232" width="11" height="14" rx="1.5" fill="#7A95A8"/><line x1="25.5" y1="237" x2="31.5" y2="237" stroke="#ffffff"/><line x1="25.5" y1="240.5" x2="31.5" y2="240.5" stroke="#ffffff"/>
 <text x="46" y="244" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">notes on studocu.com</text>
 <circle cx="204" cy="239" r="7" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="199.45" y1="243.55" x2="208.55" y2="234.45" stroke="#C4907A" stroke-width="2"/>
-<rect x="22" y="260" width="14" height="14" rx="2" fill="none" stroke="#7A95A8" stroke-width="1.6"/><line x1="25" y1="265" x2="33" y2="265" stroke="#7A95A8" stroke-width="1.3"/><line x1="25" y1="269" x2="33" y2="269" stroke="#7A95A8" stroke-width="1.3"/>
-<text x="46" y="272" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">an article on Medium</text>
+<rect x="22" y="260" width="14" height="14" rx="2" fill="#7A95A8"/><path d="M27 264 l5 3 l-5 3 z" fill="#ffffff"/>
+<text x="46" y="272" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a film on Vimeo</text>
 <circle cx="204" cy="267" r="7" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="199.45" y1="271.55" x2="208.55" y2="262.45" stroke="#C4907A" stroke-width="2"/>
 <rect x="236" y="40" width="218" height="262" rx="12" fill="#ffffff" stroke="#7D9B8A" stroke-width="1.3" filter="url(#sh-same_street)"/>
 <path d="M256 74 l26 -20 l26 20 v28 h-52 z" fill="#ffffff" stroke="#1f2933" stroke-width="1.4" stroke-linejoin="round"/><rect x="276" y="84" width="12" height="18" fill="#7D9B8A"/><rect x="262" y="78" width="9" height="8" fill="#7D9B8A"/><rect x="293" y="78" width="9" height="8" fill="#7D9B8A"/>
-<text x="368" y="84" text-anchor="middle" font-size="13" font-weight="600" font-style="normal" fill="#1f2933">on Airtel or Jio</text>
-<path d="M258 135 q-6 -7 -6 -10 a6 6 0 0 1 12 0 q0 3 -6 10 z" fill="#7A95A8"/><circle cx="258" cy="125" r="2" fill="#ffffff"/>
-<text x="276" y="132" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a friend's Maps location</text>
+<text x="378" y="84" text-anchor="middle" font-size="13" font-weight="600" font-style="normal" fill="#1f2933">Airtel and Jio, 2025</text>
+<rect x="252" y="120" width="14" height="14" rx="2" fill="none" stroke="#7A95A8" stroke-width="1.6"/><line x1="255" y1="125" x2="263" y2="125" stroke="#7A95A8" stroke-width="1.3"/><line x1="255" y1="129" x2="263" y2="129" stroke="#7A95A8" stroke-width="1.3"/>
+<text x="276" y="132" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a goo.gl short link</text>
 <circle cx="434" cy="127" r="9" fill="#7D9B8A"/><path d="M430 127 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
 <path d="M252 155 l14 -6 l-4 13 l-3 -5 z" fill="#7A95A8"/>
 <text x="276" y="160" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a Telegram group link</text>
@@ -40,8 +40,8 @@
 <rect x="253" y="232" width="11" height="14" rx="1.5" fill="#7A95A8"/><line x1="255.5" y1="237" x2="261.5" y2="237" stroke="#ffffff"/><line x1="255.5" y1="240.5" x2="261.5" y2="240.5" stroke="#ffffff"/>
 <text x="276" y="244" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">notes on studocu.com</text>
 <circle cx="434" cy="239" r="9" fill="#7D9B8A"/><path d="M430 239 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-<rect x="252" y="260" width="14" height="14" rx="2" fill="none" stroke="#7A95A8" stroke-width="1.6"/><line x1="255" y1="265" x2="263" y2="265" stroke="#7A95A8" stroke-width="1.3"/><line x1="255" y1="269" x2="263" y2="269" stroke="#7A95A8" stroke-width="1.3"/>
-<text x="276" y="272" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">an article on Medium</text>
+<rect x="252" y="260" width="14" height="14" rx="2" fill="#7A95A8"/><path d="M257 264 l5 3 l-5 3 z" fill="#ffffff"/>
+<text x="276" y="272" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a film on Vimeo</text>
 <circle cx="434" cy="267" r="9" fill="#7D9B8A"/><path d="M430 267 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-<text x="230" y="322" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">The Airtel and Jio side comes from the Poisoned Wells data, March 2026.</text>
+<text x="230" y="322" text-anchor="middle" font-size="11" font-weight="normal" font-style="normal" fill="#6b7280">The Airtel and Jio side comes from the Poisoned Wells data, March to April 2025.</text>
 </svg>
