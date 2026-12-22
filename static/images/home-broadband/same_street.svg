@@ -13,11 +13,11 @@
 <rect x="22" y="177" width="14" height="10" rx="3" fill="#7A95A8"/><path d="M25 186 l-1 4 l4 -3" fill="#7A95A8"/>
 <text x="46" y="188" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a shop's WhatsApp chat</text>
 <circle cx="204" cy="183" r="7" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="199.45" y1="187.55" x2="208.55" y2="178.45" stroke="#C4907A" stroke-width="2"/>
-<path d="M22 211 l7 -6 l7 6 v7 h-14 z" fill="#7A95A8"/>
-<text x="46" y="216" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a flat on housing.com</text>
+<rect x="23" y="204" width="11" height="14" rx="1.5" fill="#7A95A8"/><line x1="25.5" y1="209" x2="31.5" y2="209" stroke="#ffffff"/><line x1="25.5" y1="212.5" x2="31.5" y2="212.5" stroke="#ffffff"/>
+<text x="46" y="216" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a magazine on issuu.com</text>
 <circle cx="204" cy="211" r="7" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="199.45" y1="215.55" x2="208.55" y2="206.45" stroke="#C4907A" stroke-width="2"/>
-<rect x="23" y="232" width="11" height="14" rx="1.5" fill="#7A95A8"/><line x1="25.5" y1="237" x2="31.5" y2="237" stroke="#ffffff"/><line x1="25.5" y1="240.5" x2="31.5" y2="240.5" stroke="#ffffff"/>
-<text x="46" y="244" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">notes on studocu.com</text>
+<path d="M28 247 q-6 -7 -6 -10 a6 6 0 0 1 12 0 q0 3 -6 10 z" fill="#7A95A8"/><circle cx="28" cy="237" r="2" fill="#ffffff"/>
+<text x="46" y="244" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">Swiss trains on sbb.ch</text>
 <circle cx="204" cy="239" r="7" fill="#ffffff" stroke="#C4907A" stroke-width="2"/><line x1="199.45" y1="243.55" x2="208.55" y2="234.45" stroke="#C4907A" stroke-width="2"/>
 <rect x="22" y="260" width="14" height="14" rx="2" fill="#7A95A8"/><path d="M27 264 l5 3 l-5 3 z" fill="#ffffff"/>
 <text x="46" y="272" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a film on Vimeo</text>
@@ -34,11 +34,11 @@
 <rect x="252" y="177" width="14" height="10" rx="3" fill="#7A95A8"/><path d="M255 186 l-1 4 l4 -3" fill="#7A95A8"/>
 <text x="276" y="188" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a shop's WhatsApp chat</text>
 <circle cx="434" cy="183" r="9" fill="#7D9B8A"/><path d="M430 183 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-<path d="M252 211 l7 -6 l7 6 v7 h-14 z" fill="#7A95A8"/>
-<text x="276" y="216" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a flat on housing.com</text>
+<rect x="253" y="204" width="11" height="14" rx="1.5" fill="#7A95A8"/><line x1="255.5" y1="209" x2="261.5" y2="209" stroke="#ffffff"/><line x1="255.5" y1="212.5" x2="261.5" y2="212.5" stroke="#ffffff"/>
+<text x="276" y="216" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a magazine on issuu.com</text>
 <circle cx="434" cy="211" r="9" fill="#7D9B8A"/><path d="M430 211 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-<rect x="253" y="232" width="11" height="14" rx="1.5" fill="#7A95A8"/><line x1="255.5" y1="237" x2="261.5" y2="237" stroke="#ffffff"/><line x1="255.5" y1="240.5" x2="261.5" y2="240.5" stroke="#ffffff"/>
-<text x="276" y="244" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">notes on studocu.com</text>
+<path d="M258 247 q-6 -7 -6 -10 a6 6 0 0 1 12 0 q0 3 -6 10 z" fill="#7A95A8"/><circle cx="258" cy="237" r="2" fill="#ffffff"/>
+<text x="276" y="244" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">Swiss trains on sbb.ch</text>
 <circle cx="434" cy="239" r="9" fill="#7D9B8A"/><path d="M430 239 l3 3 l5 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
 <rect x="252" y="260" width="14" height="14" rx="2" fill="#7A95A8"/><path d="M257 264 l5 3 l-5 3 z" fill="#ffffff"/>
 <text x="276" y="272" text-anchor="start" font-size="11.5" font-weight="normal" font-style="normal" fill="#1f2933">a film on Vimeo</text>
