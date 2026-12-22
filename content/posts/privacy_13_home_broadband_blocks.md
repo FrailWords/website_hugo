@@ -193,11 +193,18 @@ The blocks I found are all in the answers from Excitel's DNS server. So if your 
 
 I tried this on my Excitel connection. I asked Cloudflare's 1.1.1.1 and Google's 8.8.8.8 about vimeo.com, medium.com, t.me and linktr.ee. Both gave the real IP addresses for all four, and Vimeo opened.
 
-You can change the DNS server in one of three places:
+Two public DNS servers are easy to remember: 8.8.8.8 from Google and 1.1.1.1 from Cloudflare. Either one is enough. You can also add both, so one is there if the other is down.
 
-- **On an Android phone.** Go to Settings, then Network & internet, then Private DNS. Choose "Private DNS provider hostname" and enter `one.one.one.one`. Some phone makers put this menu in a slightly different place.
+You can change the DNS server in any one of these places:
+
+- **On your home router.** Set the DNS server to 8.8.8.8, 1.1.1.1 or both. Every device at home then asks that server instead of Excitel's.
+- **On an Android phone.** Go to Settings, then Network & internet, then Private DNS. Choose "Private DNS provider hostname" and enter `dns.google` or `one.one.one.one`. Some phone makers put this menu in a slightly different place.
+- **On an iPhone.** Go to Settings, then Wi-Fi, and tap the "i" next to your home Wi-Fi. Tap Configure DNS and change Automatic to Manual. Remove the servers already listed, add `8.8.8.8`, `1.1.1.1` or both, and tap Save.
+- **On a Mac.** Go to System Settings, then Network. Choose Wi-Fi, click Details, then DNS. Click the add button under DNS Servers, enter `8.8.8.8`, `1.1.1.1` or both, and click OK.
+- **On Windows 11.** Go to Settings, then Network and Internet, and choose your Wi-Fi. Next to "DNS server assignment", click Edit. Change Automatic to Manual, turn on IPv4, enter `8.8.8.8` or `1.1.1.1`, and click Save.
 - **In Chrome.** Go to Settings, then Privacy and security, then Security, and turn on "Use secure DNS". Pick Cloudflare or Google as the provider, because the automatic setting can keep using Excitel's DNS server. Firefox has a similar setting called DNS over HTTPS.
-- **On your home router.** Set the DNS server to 1.1.1.1 or 8.8.8.8. Every device at home then asks that server instead of Excitel's.
+
+The iPhone steps only change the Wi-Fi network you're on. The menus here come from the help pages of [Google][17], [Cloudflare][18] and [Apple][19].
 
 Changing the DNS server only gets past DNS blocking. A provider that blocks by the website's name or IP address can still stop the website. For those blocks, you need a VPN.
 
@@ -263,6 +270,9 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 14. [Theatre of Authentication][14]
 15. [Poisoned Wells data: DNS measurements by ISP][15]
 16. [MediaNama: Linktree blocked in India][16]
+17. [Google: set up Google Public DNS][17]
+18. [Cloudflare: set up 1.1.1.1][18]
+19. [Apple: change DNS settings on Mac][19]
 
 [1]: <https://dnsblocks.in> "Poisoned Wells"
 [2]: <https://www.meity.gov.in/static/uploads/2024/10/1d131885a32a55ddd3a91c5e93d373af.pdf> "Information Technology Act 2000"
@@ -280,3 +290,6 @@ Changing the DNS server takes a minute, if you know what DNS is. So these blocks
 [14]: </posts/privacy_12_theatre_of_authentication/> "Theatre of Authentication"
 [15]: <https://github.com/qurbat/dnsblocks.in/tree/main/data#raw-dns-measurements-by-isp> "Poisoned Wells data"
 [16]: <https://www.medianama.com/2025/08/223-linktree-blocked-india-meity-takedown-order/> "MediaNama, August 2025"
+[17]: <https://developers.google.com/speed/public-dns/docs/using> "Google Public DNS"
+[18]: <https://developers.cloudflare.com/1.1.1.1/setup/> "Cloudflare 1.1.1.1 setup"
+[19]: <https://support.apple.com/guide/mac-help/change-dns-settings-on-mac-mh14127/mac> "Apple Mac User Guide"
