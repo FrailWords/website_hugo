@@ -115,7 +115,19 @@ domain.block.excitel.in.  3  IN  A      162.159.128.61
 
 Vimeo isn't the only one. I checked the 100,000 most popular websites in the world on my Excitel connection. Excitel blocks at least 549 of them. Across the top million, Excitel blocks about 2,000, or about 2 in every 1,000 websites.
 
-Excitel has more than one DNS server. I tried 400 of the blocked websites on another one, and none of them were blocked there. So a blocked website can sometimes open on Excitel, depending on which server answers.
+Excitel Broadband Private Limited has more than one DNS server, and the servers don't give the same answers. On 26 December 2026, I asked seven of them about the same 600 blocked websites.
+
+| DNS server | Blocked of 600 |
+|---|---|
+| 103.56.228.140 | 400 |
+| 103.56.229.130 | 398 |
+| 103.56.229.153 | 398 |
+| 103.56.228.254 | 393 |
+| 205.254.187.18 | 367 |
+| 103.56.229.131 | 318 |
+| 139.5.241.15 | 0 |
+
+My router's main DNS server is 205.254.187.18. For Medium and Vimeo, that server gives two answers at once: the block server's address and the website's real address. My phone then opened medium.com. So whether a blocked website opens on Excitel Broadband Private Limited depends on which server your connection uses.
 
 Some are blocks you'd expect, like piracy, porn and betting sites. But some are services people use every day.
 
