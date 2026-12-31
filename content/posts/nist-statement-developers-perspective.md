@@ -106,7 +106,7 @@ The type is at the end of each line:
 256 SHA256:LS2BVS9J... ssh_key_personal (ED25519)
 ```
 
-`ED25519`, or `ECDSA` with 256 at the start, are the ones on NIST's list.
+The ones on NIST's list are `ED25519`, and `ECDSA` with 256 at the start, which is P-256.
 
 ### Picking the New Type
 
@@ -118,7 +118,10 @@ I wanted a post-quantum key. OpenSSH can make one, but GitHub <a href="https://t
 I made mine in 1Password. For a key saved as a file, GitHub's commands for the two are:
 
 ```bash
+# P-384 (ssh-keygen calls it ecdsa)
 ssh-keygen -t ecdsa -b 384
+
+# RSA with 4096 bits
 ssh-keygen -t rsa -b 4096
 ```
 
