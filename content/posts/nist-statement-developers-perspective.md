@@ -20,8 +20,6 @@ So I wanted to find out:
 - whether login tokens and API keys have the same problem
 - what to change
 
-I went through this together with Claude. Claude is made by Anthropic, one of the two AI labs in this post.
-
 ## What Happened in December
 
 {{< figure size="narrow" src="/images/my-ssh-key/december.svg" alt="Timeline of December 2026. 2 December, US government: AI labs found problems in some cryptography. 5 December, Anthropic and OpenAI: the weaknesses are in the maths, with no details. 9 December, GitHub stops recommending Ed25519 for new keys. 11 December, cryptographers ask the labs for access, and over 350 have signed. 30 December, NIST: replace Ed25519 and P-256 quickly" >}}
@@ -174,6 +172,10 @@ git config --file ~/.gitconfig-work user.signingkey ~/.ssh/work_key.pub
 ## Does It Really Matter?
 
 I think it does. I don't need to know the maths, but I should know which keys I'm using and when to change them.
+
+---
+
+*Written with help from Claude, which is made by Anthropic.*
 
 ---
 
