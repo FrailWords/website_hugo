@@ -17,6 +17,8 @@ The other statements are from the [US government][3], the [AI labs][4] and the [
 
 So nothing is publicly known to be broken today. But GitHub now recommends a different type for new keys, so I changed mine.
 
+Existing Ed25519 keys still work on GitHub, so there's no rush. If you use GitHub over HTTPS, there's no SSH key to replace.
+
 Whenever I need an SSH key, I just follow the steps on GitHub's help page and get back to work. No one can break these keys anyway, so does it really matter?
 
 So I wanted to find out:
@@ -103,7 +105,7 @@ The type is at the end of each line:
 
 I wanted a post-quantum key. OpenSSH can make one, but GitHub [doesn't accept that type yet][7]. That left two older types:
 
-- **P-384**, which GitHub now [recommends][1]. This is the one to pick for a key saved as a file.
+- **P-384**, which GitHub now [recommends][1]. It works on GitHub, but AWS EC2 key pairs [only take RSA and Ed25519][10].
 - **RSA with 4096 bits**, which NIST accepts through 2028. I picked this one, because I keep my keys in 1Password and it only [supports Ed25519 and RSA][8].
 
 GitHub's command for P-384 is:
@@ -147,6 +149,8 @@ The steps use `new_key.pub`, because 1Password holds the private half and SSH on
 
 Commits that GitHub has already verified [stay verified][9], even without the old key.
 
+Deploy keys, CI jobs and servers can have keys of their own. I only changed the key on my laptop.
+
 ### Separate Keys for Work
 
 I use a different email and key for work. Git can switch between them based on the folder:
@@ -176,6 +180,7 @@ I'll have to change it again once GitHub supports the post-quantum type. Next ti
 7. [GitHub doesn't accept ssh-mldsa44-ed25519 keys yet][7]
 8. [1Password: SSH agent and supported key types][8]
 9. [GitHub: commit signatures stay verified][9]
+10. [AWS: key pairs for EC2 instances][10]
 
 [1]: <https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent> "GitHub Docs"
 [2]: <https://csrc.nist.gov/projects/crypto-transitions> "NIST crypto transitions"
@@ -186,3 +191,4 @@ I'll have to change it again once GitHub supports the post-quantum type. Next ti
 [7]: <https://thelazybyte.com/blog/github-ssh-mldsa44-ed25519-key/> "GitHub and post-quantum SSH keys"
 [8]: <https://www.1password.dev/ssh/agent> "1Password SSH agent"
 [9]: <https://github.blog/changelog/2024-12-10-persistent-commit-signature-verification-is-generally-available/> "GitHub changelog"
+[10]: <https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/create-key-pairs.html> "AWS EC2 key pairs"
