@@ -170,9 +170,7 @@ git config --file ~/.gitconfig-work user.signingkey ~/.ssh/work_key.pub
 
 ## Does It Really Matter?
 
-I think it does. I never looked at the type of key I was making, and it turned out to be one I had to replace.
-
-I'll have to change it again once GitHub supports the post-quantum type. Next time I work on a login service, I'll also check how easy it is to change its keys.
+I think it does. I don't need to know the maths, but I should know which keys I'm using and when to change them.
 
 ---
 
