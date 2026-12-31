@@ -2,12 +2,14 @@
 title: "The NIST Statement on Cryptography - A Developer's Perspective"
 date: 2026-12-31
 draft: false
+image: "/images/nist-statement-og.png"
+description: "I read the NIST statement on moving away from some of the cryptography we all use, checked my own SSH key and replaced it."
 tags: ["software-engineering", "security", "cryptography", "ssh"]
 ---
 
 I recently read a [statement][5] from NIST, the US agency that sets cryptography standards. It asks people to move away from some of the cryptography we all use, and it's a lot to take in if you don't follow the subject.
 
-One of the things on the list is *Ed25519*, the type of SSH key I use to push code to GitHub.
+One of the things on the list is *Ed25519*, the type of SSH key I was using to push code to GitHub.
 
 Whenever I need an SSH key, I just follow the steps on GitHub's help page and get back to work. No one can break these keys anyway, so does it really matter?
 
@@ -29,7 +31,7 @@ The other statements are from the [US government][3], the [AI labs][4] and the [
 ## In Short
 
 - Nothing is publicly known to be broken today. The labs say the findings "aren't an immediate threat to the public".
-- Existing Ed25519 keys still work on GitHub, so there's no rush.
+- Existing Ed25519 keys still work on GitHub.
 - GitHub now recommends a different type for new keys, so I changed mine.
 - If you use GitHub over HTTPS, there's no SSH key to replace.
 
@@ -83,7 +85,7 @@ From what I could find, login tokens (JWTs) can have the same problem. It depend
 - `ES256` uses P-256, and `EdDSA` usually uses Ed25519. NIST wants both replaced.
 - `RS256` and `ES384` use RSA and P-384, which NIST accepts for longer.
 
-So the temporary choices are the same two I had for my SSH key. If you use a login provider, the key is theirs to change.
+So `RS256` or `ES384` would be the temporary choices here. If you use a login provider, the key is theirs to change.
 
 A key that signs tokens for every user seems more important to me than my SSH key.
 
@@ -112,13 +114,14 @@ The type is at the end of each line:
 
 I wanted a post-quantum key. OpenSSH can make one, but GitHub [doesn't accept that type yet][7]. That left two older types:
 
-- **P-384**, which GitHub now [recommends][1]. It works on GitHub, but AWS EC2 key pairs [only take RSA and Ed25519][10].
+- **P-384**, which GitHub now [recommends][1]. AWS EC2 key pairs don't take it though, [only RSA and Ed25519][10].
 - **RSA with 4096 bits**, which NIST accepts through 2028. I picked this one, because I keep my keys in 1Password and it only [supports Ed25519 and RSA][8].
 
-GitHub's command for P-384 is:
+I made mine in 1Password. For a key saved as a file, GitHub's commands for the two are:
 
 ```bash
 ssh-keygen -t ecdsa -b 384
+ssh-keygen -t rsa -b 4096
 ```
 
 Either one is a temporary choice, until GitHub supports the post-quantum type.
