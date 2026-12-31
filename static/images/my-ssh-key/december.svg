@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 378" font-family="'Lora', Georgia, serif">
+<defs><filter id="sh-december" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1f2933" flood-opacity="0.12"/></filter></defs>
+<text x="230" y="24" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1f2933">December 2026</text>
+<line x1="66" y1="71.0" x2="66" y2="335.0" stroke="#7D9B8A" stroke-width="2.5"/>
+<text x="40" y="77.0" text-anchor="end" font-size="17" font-weight="600" fill="#1f2933">2</text>
+<circle cx="66" cy="71.0" r="7" fill="#7D9B8A" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="90" y="44" width="362" height="54" rx="11" fill="#ffffff" stroke="#7D9B8A" stroke-width="1.3" filter="url(#sh-december)"/>
+<g transform="translate(116 71.0)"><path d="M-11 -4 L0 -11 L11 -4 Z M-9 9 H9 M-7 -4 V9 M-2.4 -4 V9 M2.4 -4 V9 M7 -4 V9" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="67" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">US government</text>
+<text x="144" y="85" text-anchor="start" font-size="11.5" font-weight="normal" fill="#1f2933">AI labs found problems in some cryptography</text>
+<text x="40" y="143.0" text-anchor="end" font-size="17" font-weight="600" fill="#1f2933">5</text>
+<circle cx="66" cy="137.0" r="7" fill="#7D9B8A" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="90" y="110" width="362" height="54" rx="11" fill="#ffffff" stroke="#7D9B8A" stroke-width="1.3" filter="url(#sh-december)"/>
+<g transform="translate(116 137.0)"><rect x="-9" y="-9" width="18" height="18" rx="4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 -5 L1.6 -1.6 L5 0 L1.6 1.6 L0 5 L-1.6 1.6 L-5 0 L-1.6 -1.6 Z" fill="#7D9B8A"/><path d="M-4 -9 V-12 M4 -9 V-12 M-4 9 V12 M4 9 V12 M-9 -4 H-12 M-9 4 H-12 M9 -4 H12 M9 4 H12" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="133" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">Anthropic and OpenAI</text>
+<text x="144" y="151" text-anchor="start" font-size="11.5" font-weight="normal" fill="#1f2933">The weaknesses are in the maths. No details.</text>
+<text x="40" y="209.0" text-anchor="end" font-size="17" font-weight="600" fill="#1f2933">9</text>
+<circle cx="66" cy="203.0" r="7" fill="#7D9B8A" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="90" y="176" width="362" height="54" rx="11" fill="#ffffff" stroke="#7D9B8A" stroke-width="1.3" filter="url(#sh-december)"/>
+<g transform="translate(116 203.0)"><circle cx="-6" cy="0" r="5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-1 0 H11 M6 0 V5 M10.5 0 V4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="199" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">GitHub</text>
+<text x="144" y="217" text-anchor="start" font-size="11.5" font-weight="normal" fill="#1f2933">Stops recommending Ed25519 for new keys</text>
+<text x="40" y="275.0" text-anchor="end" font-size="17" font-weight="600" fill="#1f2933">11</text>
+<circle cx="66" cy="269.0" r="7" fill="#7D9B8A" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="90" y="242" width="362" height="54" rx="11" fill="#ffffff" stroke="#7D9B8A" stroke-width="1.3" filter="url(#sh-december)"/>
+<g transform="translate(116 269.0)"><circle cx="-5" cy="-5" r="3.6" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="-5" r="3.6" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-11.5 9 a6.5 7 0 0 1 13 0 M2.5 3.6 a6.5 7 0 0 1 9.5 5.4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="265" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">Cryptographers</text>
+<text x="144" y="283" text-anchor="start" font-size="11.5" font-weight="normal" fill="#1f2933">Ask the labs for access. Over 350 have signed.</text>
+<text x="40" y="341.0" text-anchor="end" font-size="17" font-weight="600" fill="#C4907A">30</text>
+<circle cx="66" cy="335.0" r="7" fill="#C4907A" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="90" y="308" width="362" height="54" rx="11" fill="#f7ece8" stroke="#C4907A" stroke-width="1.3" filter="url(#sh-december)"/>
+<g transform="translate(116 335.0)"><path d="M-8 -11 H4 L9 -6 V11 H-8 Z M4 -11 V-6 H9 M-4 -1 H5 M-4 3 H5 M-4 7 H2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="331" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">NIST</text>
+<text x="144" y="349" text-anchor="start" font-size="11.5" font-weight="normal" fill="#1f2933">Replace Ed25519 and P-256 quickly</text>
+</svg>

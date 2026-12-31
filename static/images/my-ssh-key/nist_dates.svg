@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340" font-family="'Lora', Georgia, serif">
+<text x="230" y="24" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1f2933">Where I had seen them, and how long they have</text>
+<text x="172" y="50" text-anchor="middle" font-size="11" font-weight="normal" fill="#6b7280">2027</text>
+<line x1="172" y1="56" x2="172" y2="302" stroke="#d5dade" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="212" y="50" text-anchor="middle" font-size="11" font-weight="normal" fill="#6b7280">2028</text>
+<line x1="212" y1="56" x2="212" y2="302" stroke="#d5dade" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="252" y="50" text-anchor="middle" font-size="11" font-weight="normal" fill="#6b7280">2029</text>
+<line x1="252" y1="56" x2="252" y2="302" stroke="#d5dade" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="412" y="50" text-anchor="middle" font-size="11" font-weight="normal" fill="#6b7280">2033</text>
+<line x1="412" y1="56" x2="412" y2="302" stroke="#d5dade" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="8" y="75" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">Ed25519</text>
+<text x="8" y="90" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">my old SSH key</text>
+<rect x="173" y="62" width="38" height="30" rx="6" fill="#f8f0dc" stroke="#C9A35A" stroke-width="1.3"/>
+<rect x="213" y="62" width="238" height="30" rx="6" fill="#f7ece8" stroke="#C4907A" stroke-width="1.3"/>
+<text x="332.0" y="81" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">not allowed</text>
+<text x="8" y="115" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">P-256</text>
+<text x="8" y="130" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">ES256 login tokens</text>
+<rect x="173" y="102" width="38" height="30" rx="6" fill="#f8f0dc" stroke="#C9A35A" stroke-width="1.3"/>
+<rect x="213" y="102" width="238" height="30" rx="6" fill="#f7ece8" stroke="#C4907A" stroke-width="1.3"/>
+<text x="332.0" y="121" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">not allowed</text>
+<text x="8" y="155" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">RSA</text>
+<text x="8" y="170" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">id_rsa key files</text>
+<rect x="173" y="142" width="78" height="30" rx="6" fill="#eef3f0" stroke="#7D9B8A" stroke-width="1.3"/>
+<text x="212.0" y="161" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">accepted</text>
+<rect x="253" y="142" width="158" height="30" rx="6" fill="#f8f0dc" stroke="#C9A35A" stroke-width="1.3"/>
+<text x="332.0" y="161" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">deprecated</text>
+<rect x="413" y="142" width="38" height="30" rx="6" fill="#f7ece8" stroke="#C4907A" stroke-width="1.3"/>
+<text x="8" y="195" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">P-384</text>
+<text x="8" y="210" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">GitHub's help page</text>
+<rect x="173" y="182" width="78" height="30" rx="6" fill="#eef3f0" stroke="#7D9B8A" stroke-width="1.3"/>
+<text x="212.0" y="201" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">accepted</text>
+<rect x="253" y="182" width="158" height="30" rx="6" fill="#f8f0dc" stroke="#C9A35A" stroke-width="1.3"/>
+<text x="332.0" y="201" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">deprecated</text>
+<rect x="413" y="182" width="38" height="30" rx="6" fill="#f7ece8" stroke="#C4907A" stroke-width="1.3"/>
+<text x="8" y="235" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">ML-KEM</text>
+<text x="8" y="250" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">my SSH connection</text>
+<rect x="173" y="222" width="278" height="30" rx="6" fill="#eef3f0" stroke="#7D9B8A" stroke-width="1.3"/>
+<text x="312.0" y="241" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">accepted</text>
+<text x="8" y="275" text-anchor="start" font-size="12.5" font-weight="600" fill="#1f2933">ML-DSA</text>
+<text x="8" y="290" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">GitHub doesn't take it yet</text>
+<rect x="173" y="262" width="278" height="30" rx="6" fill="#eef3f0" stroke="#7D9B8A" stroke-width="1.3"/>
+<text x="312.0" y="281" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1f2933">accepted</text>
+<rect x="94" y="312" width="13" height="13" rx="3" fill="#eef3f0" stroke="#7D9B8A" stroke-width="1.3"/>
+<text x="113" y="323" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">accepted</text>
+<rect x="192" y="312" width="13" height="13" rx="3" fill="#f8f0dc" stroke="#C9A35A" stroke-width="1.3"/>
+<text x="211" y="323" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">deprecated</text>
+<rect x="290" y="312" width="13" height="13" rx="3" fill="#f7ece8" stroke="#C4907A" stroke-width="1.3"/>
+<text x="309" y="323" text-anchor="start" font-size="11" font-weight="normal" fill="#6b7280">not allowed</text>
+</svg>
