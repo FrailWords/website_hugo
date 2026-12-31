@@ -81,7 +81,9 @@ I find the new algorithms easier to trust, because NIST picked them through an o
 From what I could find, login tokens (JWTs) can have the same problem. It depends on the `alg` field in the token:
 
 - `ES256` uses P-256, and `EdDSA` usually uses Ed25519. NIST wants both replaced.
-- `RS256` uses RSA, which NIST accepts for longer.
+- `RS256` and `ES384` use RSA and P-384, which NIST accepts for longer.
+
+So the temporary choices are the same two I had for my SSH key. If you use a login provider, the key is theirs to change.
 
 A key that signs tokens for every user seems more important to me than my SSH key.
 
