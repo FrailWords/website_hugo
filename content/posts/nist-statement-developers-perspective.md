@@ -9,16 +9,6 @@ I recently read a [statement][5] from NIST, the US agency that sets cryptography
 
 One of the things on the list is *Ed25519*, the type of SSH key I use to push code to GitHub.
 
-This is what happened in December:
-
-{{< figure size="narrow" src="/images/my-ssh-key/december.svg" alt="Timeline of December 2026. 2 December, US government: AI labs found problems in some cryptography. 5 December, Anthropic and OpenAI: the weaknesses are in the maths, with no details. 9 December, GitHub stops recommending Ed25519 for new keys. 11 December, cryptographers ask the labs for access, and over 350 have signed. 30 December, NIST: replace Ed25519 and P-256 quickly" >}}
-
-The other statements are from the [US government][3], the [AI labs][4] and the [cryptographers][6]. The labs say the findings "aren't an immediate threat to the public".
-
-So nothing is publicly known to be broken today. But GitHub now recommends a different type for new keys, so I changed mine.
-
-Existing Ed25519 keys still work on GitHub, so there's no rush. If you use GitHub over HTTPS, there's no SSH key to replace.
-
 Whenever I need an SSH key, I just follow the steps on GitHub's help page and get back to work. No one can break these keys anyway, so does it really matter?
 
 So I wanted to find out:
@@ -29,6 +19,19 @@ So I wanted to find out:
 - what to change
 
 I went through this together with Claude. Claude is made by Anthropic, one of the two AI labs in this post.
+
+## What Happened in December
+
+{{< figure size="narrow" src="/images/my-ssh-key/december.svg" alt="Timeline of December 2026. 2 December, US government: AI labs found problems in some cryptography. 5 December, Anthropic and OpenAI: the weaknesses are in the maths, with no details. 9 December, GitHub stops recommending Ed25519 for new keys. 11 December, cryptographers ask the labs for access, and over 350 have signed. 30 December, NIST: replace Ed25519 and P-256 quickly" >}}
+
+The other statements are from the [US government][3], the [AI labs][4] and the [cryptographers][6].
+
+## In Short
+
+- Nothing is publicly known to be broken today. The labs say the findings "aren't an immediate threat to the public".
+- Existing Ed25519 keys still work on GitHub, so there's no rush.
+- GitHub now recommends a different type for new keys, so I changed mine.
+- If you use GitHub over HTTPS, there's no SSH key to replace.
 
 ## What My Laptop Was Using
 
