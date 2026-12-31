@@ -56,7 +56,9 @@ I had been seeing most of these names for years, in file names like `id_rsa` and
 
 {{< figure size="narrow" src="/images/my-ssh-key/nist_dates.svg" alt="Where I had seen each type and how long NIST accepts it. Ed25519, my old SSH key, and P-256, in ES256 login tokens: deprecated in 2027 and not allowed from 2028. RSA, in id_rsa key files, and P-384, on GitHub's help page: accepted through 2028, deprecated from 2029, not allowed from 2033. ML-KEM, in my SSH connection, and ML-DSA, which GitHub doesn't take yet: accepted throughout" >}}
 
-So if your key is Ed25519 or P-256, [NIST][2] wants it replaced by the end of 2027. RSA and P-384 have a few more years, though the 2033 date is still a plan. The last two are the post-quantum types.
+So if your key is Ed25519 or P-256, [NIST][2] wants it replaced by the end of 2027. RSA and P-384 have a few more years.
+
+2033 is when NIST plans to retire all the older types, leaving only the last two rows, which are the post-quantum ones.
 
 NIST is acting on the AI labs' findings, which it says "pose a risk to some traditional public key cryptography". The labs say the post-quantum types aren't affected.
 
