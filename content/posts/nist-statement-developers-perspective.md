@@ -161,7 +161,7 @@ Deploy keys, CI jobs and servers can have keys of their own. I only changed the 
 
 ### Separate Keys for Work
 
-I use a different email and key for work. Git can switch between them based on the folder:
+I use a different email and key for work. All my work repos are inside one folder, which I'll call `~/work` here. These commands tell Git to use my work email and key for every repo in that folder:
 
 ```bash
 git config --global 'includeIf.gitdir:~/work/.path' '~/.gitconfig-work'
