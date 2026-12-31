@@ -7,7 +7,7 @@ description: "I read the NIST statement on moving away from some of the cryptogr
 tags: ["software-engineering", "security", "cryptography", "ssh"]
 ---
 
-I recently read a [statement][5] from NIST, the US agency that sets cryptography standards. It asks people to move away from some of the cryptography we all use, and it's a lot to take in if you don't follow the subject.
+I recently read a <a href="https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">statement</a> from NIST, the US agency that sets cryptography standards. It asks people to move away from some of the cryptography we all use, and it's a lot to take in if you don't follow the subject.
 
 One of the things on the list is *Ed25519*, the type of SSH key I was using to push code to GitHub.
 
@@ -26,7 +26,7 @@ I went through this together with Claude. Claude is made by Anthropic, one of th
 
 {{< figure size="narrow" src="/images/my-ssh-key/december.svg" alt="Timeline of December 2026. 2 December, US government: AI labs found problems in some cryptography. 5 December, Anthropic and OpenAI: the weaknesses are in the maths, with no details. 9 December, GitHub stops recommending Ed25519 for new keys. 11 December, cryptographers ask the labs for access, and over 350 have signed. 30 December, NIST: replace Ed25519 and P-256 quickly" >}}
 
-The other statements are from the [US government][3], the [AI labs][4] and the [cryptographers][6].
+The other statements are from the <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" target="_blank" rel="noopener noreferrer">US government</a>, the <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">AI labs</a> and the <a href="https://cryptography-letter.ai" target="_blank" rel="noopener noreferrer">cryptographers</a>.
 
 ## In Short
 
@@ -58,7 +58,7 @@ I had been seeing most of these names for years, in file names like `id_rsa` and
 
 {{< figure size="narrow" src="/images/my-ssh-key/nist_dates.svg" alt="Where I had seen each type and how long NIST accepts it. Ed25519, my old SSH key, and P-256, in ES256 login tokens: deprecated in 2027 and not allowed from 2028. RSA, in id_rsa key files, and P-384, on GitHub's help page: accepted through 2028, deprecated from 2029, not allowed from 2033. ML-KEM, in my SSH connection, and ML-DSA, which GitHub doesn't take yet: accepted throughout" >}}
 
-So if your key is Ed25519 or P-256, [NIST][2] wants it replaced by the end of 2027. RSA and P-384 have a few more years.
+So if your key is Ed25519 or P-256, <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" rel="noopener noreferrer">NIST</a> wants it replaced by the end of 2027. RSA and P-384 have a few more years.
 
 2033 is when NIST plans to retire all the older types, leaving only the last two rows, which are the post-quantum ones.
 
@@ -74,7 +74,7 @@ From what I could find, NIST doesn't say it's broken. The labs haven't said whic
 
 I'm not a cryptography person. I rely on researchers who know better, and they normally check each other's published work.
 
-This time most of them can't check either. More than 350 have signed [a letter][6] asking the labs for access to the AI models.
+This time most of them can't check either. More than 350 have signed <a href="https://cryptography-letter.ai" target="_blank" rel="noopener noreferrer">a letter</a> asking the labs for access to the AI models.
 
 I find the new algorithms easier to trust, because NIST picked them through an open contest that ran for years.
 
@@ -112,10 +112,10 @@ The type is at the end of each line:
 
 ### Picking the New Type
 
-I wanted a post-quantum key. OpenSSH can make one, but GitHub [doesn't accept that type yet][7]. That left two older types:
+I wanted a post-quantum key. OpenSSH can make one, but GitHub <a href="https://thelazybyte.com/blog/github-ssh-mldsa44-ed25519-key/" target="_blank" rel="noopener noreferrer">doesn't accept that type yet</a>. That left two older types:
 
-- **P-384**, which GitHub now [recommends][1]. AWS EC2 key pairs don't take it though, [only RSA and Ed25519][10].
-- **RSA with 4096 bits**, which NIST accepts through 2028. I picked this one, because I keep my keys in 1Password and it only [supports Ed25519 and RSA][8].
+- **P-384**, which GitHub now <a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent" target="_blank" rel="noopener noreferrer">recommends</a>. AWS EC2 key pairs don't take it though, <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/create-key-pairs.html" target="_blank" rel="noopener noreferrer">only RSA and Ed25519</a>.
+- **RSA with 4096 bits**, which NIST accepts through 2028. I picked this one, because I keep my keys in 1Password and it only <a href="https://www.1password.dev/ssh/agent" target="_blank" rel="noopener noreferrer">supports Ed25519 and RSA</a>.
 
 I made mine in 1Password. For a key saved as a file, GitHub's commands for the two are:
 
@@ -157,7 +157,7 @@ The steps use `new_key.pub`, because 1Password holds the private half and SSH on
 
 5. I removed the old key from GitHub and from my laptop.
 
-Commits that GitHub has already verified [stay verified][9], even without the old key.
+Commits that GitHub has already verified <a href="https://github.blog/changelog/2024-12-10-persistent-commit-signature-verification-is-generally-available/" target="_blank" rel="noopener noreferrer">stay verified</a>, even without the old key.
 
 Deploy keys, CI jobs and servers can have keys of their own. I only changed the key on my laptop.
 
@@ -179,24 +179,13 @@ I think it does. I don't need to know the maths, but I should know which keys I'
 
 **References**
 
-1. [GitHub: generating a new SSH key][1]
-2. [NIST: cryptographic algorithm transitions][2]
-3. [Joint statement from ONCD, NSA and CISA, 2 December 2026][3]
-4. [Joint statement from Anthropic and OpenAI, 5 December 2026][4]
-5. [NIST: follow-up to the joint statement, 30 December 2026][5]
-6. [A Statement from Cryptography Researchers, 11 December 2026][6]
-7. [GitHub doesn't accept ssh-mldsa44-ed25519 keys yet][7]
-8. [1Password: SSH agent and supported key types][8]
-9. [GitHub: commit signatures stay verified][9]
-10. [AWS: key pairs for EC2 instances][10]
-
-[1]: <https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent> "GitHub Docs"
-[2]: <https://csrc.nist.gov/projects/crypto-transitions> "NIST crypto transitions"
-[3]: <https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/> "Joint statement, 2 December 2026"
-[4]: <https://www.anthropic.com/news/joint-statement-cryptography> "Anthropic and OpenAI joint statement"
-[5]: <https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography> "NIST follow-up"
-[6]: <https://cryptography-letter.ai> "Open letter"
-[7]: <https://thelazybyte.com/blog/github-ssh-mldsa44-ed25519-key/> "GitHub and post-quantum SSH keys"
-[8]: <https://www.1password.dev/ssh/agent> "1Password SSH agent"
-[9]: <https://github.blog/changelog/2024-12-10-persistent-commit-signature-verification-is-generally-available/> "GitHub changelog"
-[10]: <https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/create-key-pairs.html> "AWS EC2 key pairs"
+1. <a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent" target="_blank" rel="noopener noreferrer">GitHub: generating a new SSH key</a>
+2. <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" rel="noopener noreferrer">NIST: cryptographic algorithm transitions</a>
+3. <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" target="_blank" rel="noopener noreferrer">Joint statement from ONCD, NSA and CISA, 2 December 2026</a>
+4. <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Joint statement from Anthropic and OpenAI, 5 December 2026</a>
+5. <a href="https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">NIST: follow-up to the joint statement, 30 December 2026</a>
+6. <a href="https://cryptography-letter.ai" target="_blank" rel="noopener noreferrer">A Statement from Cryptography Researchers, 11 December 2026</a>
+7. <a href="https://thelazybyte.com/blog/github-ssh-mldsa44-ed25519-key/" target="_blank" rel="noopener noreferrer">GitHub doesn't accept ssh-mldsa44-ed25519 keys yet</a>
+8. <a href="https://www.1password.dev/ssh/agent" target="_blank" rel="noopener noreferrer">1Password: SSH agent and supported key types</a>
+9. <a href="https://github.blog/changelog/2024-12-10-persistent-commit-signature-verification-is-generally-available/" target="_blank" rel="noopener noreferrer">GitHub: commit signatures stay verified</a>
+10. <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/create-key-pairs.html" target="_blank" rel="noopener noreferrer">AWS: key pairs for EC2 instances</a>
