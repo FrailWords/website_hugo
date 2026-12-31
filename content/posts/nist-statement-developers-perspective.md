@@ -9,7 +9,7 @@ I recently read a [statement][5] from NIST, the US agency that sets cryptography
 
 One of the things on the list is *Ed25519*, the type of SSH key I use to push code to GitHub.
 
-This is what has happened so far this month:
+This is what happened in December:
 
 {{< figure size="narrow" src="/images/my-ssh-key/december.svg" alt="Timeline of December 2026. 2 December, US government: AI labs found problems in some cryptography. 5 December, Anthropic and OpenAI: the weaknesses are in the maths, with no details. 9 December, GitHub stops recommending Ed25519 for new keys. 11 December, cryptographers ask the labs for access, and over 350 have signed. 30 December, NIST: replace Ed25519 and P-256 quickly" >}}
 
